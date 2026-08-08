@@ -5,7 +5,7 @@
 **C++ / Rust Developer · OS Implementation Learner · Gamer**
 
 <picture>
-  <img src="https://readme-typing-svg.demolab.com/?lines=C%2B%2B+%2F+Rust+Developer;Currently+learning+OS+Implementation;Gamer+%26+Open+Source+Enthusiast&center=true&width=520&height=45&color=58A6FF&vCenter=true&size=20&pause=800" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com/?lines=C%2B%2B+%2F+Rust+Developer;Currently+learning+OS+Implementation;Gamer+%26+Open+Source+Enthusiast&center=true&width=520&height=45&color=58A6FF&vCenter=true&size=20&pause=800&font=JetBrains%20Mono" alt="Typing SVG">
 </picture>
 
 </div>
@@ -37,16 +37,9 @@
 
 </div>
 
-## 🚀 Featured Projects
+## 📌 Featured Projects
 
-| Project | Description | Language |
-| --- | --- | --- |
-| 🔧 [rtree](https://github.com/xjimlinx/rtree) | A simplified version of the `tree` tool written in Rust | ![Rust](https://img.shields.io/github/languages/top/xjimlinx/rtree?style=flat-square) |
-| 🐧 [Linux-Good-Apps](https://github.com/xjimlinx/Linux-Good-Apps) | My backup list of useful Linux software | ![shields](https://img.shields.io/github/languages/top/xjimlinx/Linux-Good-Apps?style=flat-square) |
-| 🛗 [OOP-Elevator](https://github.com/xjimlinx/OOP-Elevator) | OOP-Elevator project | ![C++](https://img.shields.io/github/languages/top/xjimlinx/OOP-Elevator?style=flat-square) |
-| ⌨️ [Vim-Settings](https://github.com/xjimlinx/Vim-Settings) | My Vim configuration | ![Vim Script](https://img.shields.io/github/languages/top/xjimlinx/Vim-Settings?style=flat-square) |
-
-> The language badges above auto-update from each repo.
+> My pinned repositories are shown in the "Pinned" section above — they update automatically when I change my pins.
 
 ## 🛠️ Tech Stack
 
