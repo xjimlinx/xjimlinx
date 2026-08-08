@@ -28,7 +28,6 @@
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fxjimlinx&label=Followers&query=followers&style=flat-square&color=58A6FF&labelColor=0d1117" alt="Followers">
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fxjimlinx&label=Public%20Repos&query=public_repos&style=flat-square&color=3FB950&labelColor=0d1117" alt="Public Repos">
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fxjimlinx&label=Following&query=following&style=flat-square&color=A371F7&labelColor=0d1117" alt="Following">
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3Axjimlinx&label=Total%20Commits&query=total_count&style=flat-square&color=F778BA&labelColor=0d1117" alt="Total Commits">
 
 <br><br>
 
