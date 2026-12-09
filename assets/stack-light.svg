@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="222" viewBox="0 0 880 222" role="img" aria-label="Systems architecture stack">
+  <defs>
+    <style>
+      .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="221" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  
+  <g transform="translate(16, 16)">
+    <rect x="0" y="0" width="848" height="40" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="40" rx="2" fill="#8250df"/>
+    <text x="18" y="24.5" class="mono" font-size="11" font-weight="700" fill="#8250df">EDA &amp; TOOLING</text>
+    <line x1="168" y1="9" x2="168" y2="31" stroke="#d0d7de" stroke-width="1"/>
+    <text x="184" y="24.5" class="sans" font-size="12.5" fill="#1f2328">HiFPGA (Software FPGA &amp; HiRISC-16)   ·   ext4fs-tool   ·   Linux Driver Fixes   ·   AI Agent Tooling</text>
+  </g>
+  <g transform="translate(16, 66)">
+    <rect x="0" y="0" width="848" height="40" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="40" rx="2" fill="#1a7f37"/>
+    <text x="18" y="24.5" class="mono" font-size="11" font-weight="700" fill="#1a7f37">OS &amp; STORAGE</text>
+    <line x1="168" y1="9" x2="168" y2="31" stroke="#d0d7de" stroke-width="1"/>
+    <text x="184" y="24.5" class="sans" font-size="12.5" fill="#1f2328">NPUcore-Aspera (Dual-Arch Rust Kernel)   ·   Mainline Linux (Arch ARM)   ·   Ext4 / VFS</text>
+  </g>
+  <g transform="translate(16, 116)">
+    <rect x="0" y="0" width="848" height="40" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="40" rx="2" fill="#0969da"/>
+    <text x="18" y="24.5" class="mono" font-size="11" font-weight="700" fill="#0969da">BOOT &amp; HYPERVISOR</text>
+    <line x1="168" y1="9" x2="168" y2="31" stroke="#d0d7de" stroke-width="1"/>
+    <text x="184" y="24.5" class="sans" font-size="12.5" fill="#1f2328">hvisor (RK3588 · x86 Z270 · i.MX8MP)   ·   minihv-labs   ·   X-Boot (U-Boot)   ·   Project Mu UEFI</text>
+  </g>
+  <g transform="translate(16, 166)">
+    <rect x="0" y="0" width="848" height="40" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="40" rx="2" fill="#9a6700"/>
+    <text x="18" y="24.5" class="mono" font-size="11" font-weight="700" fill="#9a6700">HARDWARE TARGETS</text>
+    <line x1="168" y1="9" x2="168" y2="31" stroke="#d0d7de" stroke-width="1"/>
+    <text x="184" y="24.5" class="sans" font-size="12.5" fill="#1f2328">RK3588 (Orange Pi 5 Plus)   ·   SM8250 (OnePlus 8)   ·   Intel Z270   ·   i.MX8MP   ·   LA2K1000 / 2K300</text>
+  </g>
+</svg>
